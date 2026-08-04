@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Style/EditProduct.css">
+
+    <title>Edit Product</title>
+</head>
+<body>
+    <div class="container">
+        <form id="form">
+            <h1>Edit Product</h1>
+
+            <div class="form-group mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name"  value="">
+            </div>
+            <div class="form-group mb-3">
+                <label for="category" class="form-label">Category</label>
+                <input type="text" class="form-control" id="category" value="">
+            </div>
+            <div class="form-group mb-3">
+                <label for="price" class="form-label">Price</label>
+                <input type="number" class="form-control" id="price" value="">
+            </div>
+            <div class="form-group mb-3">
+                <label for="quantity" class="form-label">Quantity</label>
+                <input type="number" class="form-control" id="quantity" value="">
+            </div>
+            <button type="submit" class="btn btn-default" id="btn">Edit Product</button>
+            <p id="message"></p>
+        </form>
+    </div>
+    <script src="../JS/EditProduct.js"></script>
+</body>
+</html>
